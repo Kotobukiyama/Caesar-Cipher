@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1784679686 source:d:\projetos de programas\cpp\caesar-cipher\main.cpp
+	<iostream>
+	<string>
+
+1785197717 source:d:\projetos de programas\cpp\caesar-cipher\cipher.cpp
+	"cipher.h"
+	<iostream>
+	<string>
+
+1785197702 d:\projetos de programas\cpp\caesar-cipher\cipher.h
+
